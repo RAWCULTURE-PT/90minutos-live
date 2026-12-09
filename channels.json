@@ -1,24 +1,6 @@
 {
-  "generated": "2026-12-08 12:27",
+  "generated": "2026-12-09 00:23",
   "channels": {
-    "NOR-NED": [
-      "Sport TV 5"
-    ],
-    "ENG-FRA": [
-      "Sport TV 5"
-    ],
-    "ESP-ENG": [
-      "Sport TV 5"
-    ],
-    "ENG-GER": [
-      "Sport TV 5"
-    ],
-    "GER-CZE": [
-      "Sport TV 5"
-    ],
-    "QAT-KSA": [
-      "Sport TV 5"
-    ],
     "ENG-ESP": [
       "Sport TV 5"
     ],
@@ -35,6 +17,9 @@
       "Sport TV 5"
     ],
     "AUT-TUR": [
+      "Sport TV 5"
+    ],
+    "QAT-KSA": [
       "Sport TV 5"
     ],
     "FRA-CRO": [
@@ -71,6 +56,9 @@
       "Sport TV 5"
     ],
     "BEL-NED": [
+      "Sport TV 5"
+    ],
+    "ENG-FRA": [
       "Sport TV 5"
     ],
     "SCO-BIH": [
