@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 11:12",
+  "generated": "2026-12-12 04:37",
   "channels": {
     "CAN-USA": [
       "Sport TV 5"
@@ -35,6 +35,24 @@
       "Sport TV 5"
     ],
     "GER-BEL": [
+      "Sport TV 5"
+    ],
+    "TUR-ESP": [
+      "Sport TV 5"
+    ],
+    "POR-ESP": [
+      "Sport TV 5"
+    ],
+    "FRA-ENG": [
+      "Sport TV 5"
+    ],
+    "NOR-NED": [
+      "Sport TV 5"
+    ],
+    "ESP-ENG": [
+      "Sport TV 5"
+    ],
+    "JPN-QAT": [
       "Sport TV 5"
     ],
     "_": [
