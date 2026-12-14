@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 01:24",
+  "generated": "2026-12-14 16:26",
   "results": {
     "MEX-RSA": {
       "home": 2,
@@ -289,62 +289,6 @@
       "home": 3,
       "away": 3
     },
-    "RSA-CAN": {
-      "home": 0,
-      "away": 1
-    },
-    "BRA-JPN": {
-      "home": 2,
-      "away": 1
-    },
-    "GER-PAR": {
-      "home": 4,
-      "away": 5
-    },
-    "NED-MAR": {
-      "home": 3,
-      "away": 4
-    },
-    "CIV-NOR": {
-      "home": 1,
-      "away": 2
-    },
-    "FRA-SWE": {
-      "home": 3,
-      "away": 0
-    },
-    "MEX-ECU": {
-      "home": 2,
-      "away": 0
-    },
-    "ENG-COD": {
-      "home": 2,
-      "away": 1
-    },
-    "BEL-SEN": {
-      "home": 3,
-      "away": 2
-    },
-    "USA-BIH": {
-      "home": 2,
-      "away": 0
-    },
-    "ESP-AUT": {
-      "home": 3,
-      "away": 0
-    },
-    "POR-CRO": {
-      "home": 2,
-      "away": 1
-    },
-    "SUI-ALG": {
-      "home": 2,
-      "away": 0
-    },
-    "AUS-EGY": {
-      "home": 3,
-      "away": 5
-    },
     "ARG-CPV": {
       "home": 3,
       "away": 2
@@ -364,10 +308,6 @@
     "BRA-NOR": {
       "home": 1,
       "away": 2
-    },
-    "MEX-ENG": {
-      "home": 2,
-      "away": 3
     },
     "POR-ESP": {
       "home": 0,
