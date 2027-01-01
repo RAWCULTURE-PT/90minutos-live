@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 22:53",
+  "generated": "2027-01-01 04:14",
   "channels": {
     "UZB-JOR": [
       "Sport TV 5"
@@ -131,6 +131,15 @@
       "Sport TV 5"
     ],
     "KSA-QAT": [
+      "Sport TV 5"
+    ],
+    "KOR-JPN": [
+      "Sport TV 5"
+    ],
+    "JPN-KOR": [
+      "Sport TV 5"
+    ],
+    "UZB-KSA": [
       "Sport TV 5"
     ],
     "_": [
